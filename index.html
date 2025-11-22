@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- INSTRUÇÃO BASE: Força o navegador a usar este diretório como raiz para todos os caminhos -->
+    <base href=".">
+
+    <title>Quiz em Libras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Libras Descomplicada</h1>
+            <p class="subtitle">Teste seus conhecimentos!</p>
+        </header>
+
+        <!-- Card de Introdução -->
+        <div class="card" id="start-card">
+            <div class="final-score"> <!-- Reutilizando a classe para manter o estilo -->
+                <h2>Bem-vindo(a)!</h2>
+                <p>Pronto(a) para aprender o básico de Libras?</p>
+                <button class="btn next" id="start-button">Começar!</button>
+            </div>
+        </div>
+
+        <!-- Card de Apresentação (NOVO) -->
+        <div class="card" id="presentation-card" style="display: none;">
+            <div class="final-score"> <!-- Reutilizando a classe para manter o estilo -->
+                <h2>Introdução ao Básico de LIBRAS</h2>
+                <p style="font-size: 1.1rem; text-align: left; color: var(--muted); margin-bottom: 1.5rem; line-height: 1.6;">
+                    <span style="color: #000;">Aprenda alguns sinais básicos que você verá no quiz:</span>
+                    <br><br>
+                    <b> Oi:</b><span style="color: #000;"> Mão fechada de lado com o mindinho levantado.</span>
+                    <br><br>
+                    <b> Tudo bem?:</b><span style="color: #000;"> Pontas dos dedos juntas, voltada para você, se afastando e abrindo.</span>
+                    <br><br>
+                    <b> Meu nome é...:</b><span style="color: #000;"> Palma da mão para frente, dedos indicador e do meio juntos, indo para o lado.</span>
+                    <br><br>
+                    <b> Obrigado(a):</b><span style="color: #000;"> Mão na testa e depois para frente.</span>
+                    <br><br>
+                    <b> Desculpa:</b><span style="color: #000;"> Mão fechada com mindinho e dedão para fora.</span>
+                </p>
+                <button class="btn next" id="play-button">Ir para o Quiz!</button>
+            </div>
+        </div>
+
+        <!-- Card do Quiz (escondido inicialmente) -->
+        <div class="card" id="quiz-card" style="display: none;">
+            <div class="quiz-header">
+                <span class="question-number" id="question-number"></span>
+                <span class="score" id="score"></span>
+            </div>
+
+            <div class="image-wrap">
+                <img id="question-image" src="" alt="Sinal em Libras a ser adivinhado">
+            </div>
+
+            <div class="alternatives" id="alternatives">
+                <!-- Botões de alternativa serão gerados pelo JavaScript -->
+            </div>
+
+            <div class="feedback" id="feedback"></div>
+
+            <div class="controls">
+                <button class="btn next" id="next-button" style="display: none;">Próxima</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
